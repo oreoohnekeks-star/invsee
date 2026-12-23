@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "invzaehler",
+  "version": "1.0.0",
+  "name": "InvZaehler",
+  "description": "Zeigt Totems und Crystals aus einem selbst geoeffneten /invsee-Fenster auf einer lokalen Seite. Sendet nichts an den Server.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.invzaehler.InvZaehlerClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

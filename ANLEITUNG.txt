@@ -1,0 +1,20 @@
+InvZaehler (Fabric, Minecraft 1.21.11)
+
+BAUEN
+1. JDK 21 installieren (z. B. Adoptium Temurin 21).
+2. ZIP entpacken, im Ordner "InvZaehler" ein Terminal oeffnen.
+3. Windows: .\gradlew.bat build      Mac/Linux: sh gradlew build
+   (Das erste Mal braucht Internet und dauert ein paar Minuten.)
+4. Die Mod liegt in build/libs/invzaehler-1.0.0.jar (nicht die -sources.jar).
+
+INSTALLIEREN
+Die jar und die Fabric API in den mods-Ordner legen.
+
+BENUTZEN
+1. Minecraft starten, im Browser http://127.0.0.1:8765 oeffnen.
+2. Das Browserfenster auf den zweiten Bildschirm ziehen.
+3. Im Spiel /invsee Name eingeben. Der Stand bleibt stehen, sobald du das Fenster schliesst.
+
+Die Mod sendet selbst nichts an den Server. Frag trotzdem vorher das HugoSMP-Team,
+ob sie erlaubt ist. Angezeigt werden Totems, Crystals, Ruestung und das restliche Inventar.
+Inhalte von Shulkerkisten werden nicht mitgezaehlt.
